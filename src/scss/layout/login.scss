@@ -1,0 +1,87 @@
+@use 'base/variables' as v;
+
+.contenedor-login {
+    display: flex;
+    justify-content: center;
+    background-color: v.$blanco-gris;
+}
+
+.formulario-login {
+    font-family: v.$fuente-principal;
+    font-size: 1.8rem;
+
+    h1 {
+        text-align: center;
+        margin-top: 10rem;
+        color: v.$azul;
+        margin-bottom: 8rem;
+    }
+
+    fieldset {
+        border: none;
+        display: flex;
+        flex-direction: column;
+        margin-top: 2.5rem;
+    }
+    fieldset label {
+        color: v.$azul;
+    }
+
+    fieldset input {
+        border: none;
+        border-bottom: solid 1px v.$azul;
+        width: 25rem;
+
+    }
+
+    fieldset input:focus {
+        outline: none;
+    }
+
+}
+
+.formulario-login fieldset:nth-child(4) {
+    align-items: center;
+}
+
+.input-user {
+    background: url(/src/galeria/person_24dp_3CC3BE_FILL0_wght400_GRAD0_opsz24.svg);
+    background-repeat: no-repeat;
+    background-position: 200px center;
+
+}
+
+.input-pass {
+    background: url(/src/galeria/key_24dp_3CC3BE_FILL0_wght400_GRAD0_opsz24.svg);
+    background-repeat: no-repeat;
+    background-position: 200px center;
+
+}
+.show-pass-contenedor {
+
+     label {
+        cursor: pointer;
+     }
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: row-reverse;
+    margin-top: 5rem;
+    
+ 
+}
+ #show-pass{
+    appearance: none;
+    border: solid 1px v.$verde;
+    cursor: pointer;
+    width: 2rem;
+    border-radius: 100%;
+}
+#show-pass:checked{
+  border-radius: 100%;
+ appearance: none;
+ background: v.$azul;
+ color: v.$blanco;
+ border: solid 1px v.$verde;
+
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="build/css/app.css">
+    <title>Login</title>
+</head>
+
+<body>
+    <div class="contenedor-login">
+        <form action="api/login.php" method="post" class="formulario-login">
+            <h1>Panel de control</h1>
+            <fieldset>
+                <label for="usuario" ">Usuario</label>
+            <input  class=" input-user" type="text" id="usuario" name="usuario" required>
+            </fieldset>
+            <fieldset>
+                <label for="contraseña">Contraseña</label>
+                <input id="pass-login" class="input-pass" name="contrasena" type="password" required>
+            </fieldset>
+            <div class="show-pass-contenedor">
+                <label for="show-pass">Mostrar contraseña</label>
+                <input id="show-pass" type="checkbox">
+            </div>
+            <fieldset>
+                <input class="btn" type="submit" value="Entrar">
+            </fieldset>
+
+        </form>
+        <div id="mensajeError" style="margin-top: 10px; color: red; font-weight: bold;"></div>
+    </div>
+
+    <script src="showPass.js"></script>
+    <script src="login.js"></script>
+</body>
+
+</html>

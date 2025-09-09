@@ -1,0 +1,22 @@
+@use 'variables';
+
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+    scroll-padding-top: 0rem;
+    overflow-x: hidden;
+}
+body {
+    overflow-x: hidden;
+    background-color: #fff;
+}
+*, 
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+a{ 
+    text-decoration: none;
+    color: aqua;
+} 
+
